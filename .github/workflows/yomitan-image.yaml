@@ -1,4 +1,4 @@
-name: Yomitan image
+name: Publish laverna yomitan audio server
 
 on:
   workflow_dispatch:
