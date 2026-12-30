@@ -31,7 +31,7 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/occamist/laverna:latest
-            ghcr.io/occamist/laverna:${{ github.sha }}
+            ghcr.io/occamist/laverna-yomitan:latest
+            ghcr.io/occamist/laverna-yomitan:${{ github.sha }}
           labels: |
             org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
