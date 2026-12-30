@@ -1,0 +1,17 @@
+services:
+  laverna:
+    image: ghcr.io/occamist/laverna:latest
+    pull_policy: always
+    restart: unless-stopped
+    networks:
+      - traefik-network
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.laverna.rule=Host(`yomitan.occamist.dev`)"
+      - "traefik.http.routers.laverna.entrypoints=websecure"
+      - "traefik.http.services.laverna.loadbalancer.server.port=8770"
+      - "traefik.http.routers.laverna.tls.certresolver=leresolver"
+
+networks:
+  traefik-network:
+    external: true
